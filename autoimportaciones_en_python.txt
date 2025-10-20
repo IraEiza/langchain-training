@@ -1,0 +1,18 @@
+// Ponerlo en setting.json del user
+
+{
+
+    // --- CONFIGURACIÓN PYTHON ---
+    "[python]": {
+        "editor.codeActionsOnSave": [
+            "source.organizeImports"
+        ],
+        "editor.quickSuggestions": {
+            "other": true,
+            "comments": false,
+            "strings": true
+        }
+    },
+
+    "python.analysis.autoImportCompletions": true
+}
